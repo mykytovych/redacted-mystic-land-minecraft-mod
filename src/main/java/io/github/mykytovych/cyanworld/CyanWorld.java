@@ -1,6 +1,6 @@
 package io.github.mykytovych.cyanworld;
 import io.github.mykytovych.cyanworld.block.ModBlocks;
-
+import io.github.mykytovych.cyanworld.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.ResourceLocation;
@@ -22,6 +22,7 @@ public class CyanWorld implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModBlocks.initialize();
+		ModItems.initialize();
 		LOGGER.info("Hello Fabric world!");
 	}
 
