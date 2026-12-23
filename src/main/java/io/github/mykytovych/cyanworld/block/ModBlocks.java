@@ -17,7 +17,7 @@ import net.minecraft.world.level.block.SoundType;
 
 public class ModBlocks {
 	public static final Block CYAN_PORTAL_FRAME = register(
-			new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(1.5f, 6.0f)),
+			new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(1.5f, 6.0f).requiresCorrectToolForDrops()),
 			"cyan_portal_frame",
 			true
 	);
