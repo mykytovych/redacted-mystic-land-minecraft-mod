@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "cyan-world",
+	"version": "${version}",
+	"name": "Cyan World",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "AGPL-3.0-only",
+	"icon": "assets/cyan-world/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.mykytovych.cyanworld.CyanWorld"
+		],
+		"client": [
+			"io.github.mykytovych.cyanworld.client.CyanWorldClient"
+		]
+	},
+	"mixins": [
+		"cyan-world.mixins.json",
+		{
+			"config": "cyan-world.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
