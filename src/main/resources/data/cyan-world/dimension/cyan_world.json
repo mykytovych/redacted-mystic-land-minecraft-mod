@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:overworld",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "cyan-world:cyan_world",
+    "biome_source": { "type": "minecraft:fixed", "biome": "cyan-world:cyan_plains" }
+  }
+}
