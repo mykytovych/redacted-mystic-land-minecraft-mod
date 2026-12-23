@@ -19,7 +19,13 @@
     "water_color": 48340,
     "water_fog_color": 27000,
     "grass_color": 3065014,
-    "foliage_color": 2076576
+    "foliage_color": 2076576,
+    "music": {
+        "sound": "cyan-world:music.cyan_world",
+        "min_delay": 100,
+        "max_delay": 200,
+        "replace_current_music": true
+    }
   },
   "features": [
     [],
