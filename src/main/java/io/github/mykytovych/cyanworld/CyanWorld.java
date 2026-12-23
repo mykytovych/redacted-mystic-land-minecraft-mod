@@ -1,11 +1,15 @@
 package io.github.mykytovych.cyanworld;
-
+import io.github.mykytovych.cyanworld.block.ModBlocks;
+import io.github.mykytovych.cyanworld.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.ResourceLocation;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+
+
+
 
 public class CyanWorld implements ModInitializer {
 	public static final String MOD_ID = "cyan-world";
@@ -17,10 +21,8 @@ public class CyanWorld implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
-
+		ModBlocks.initialize();
+		ModItems.initialize();
 		LOGGER.info("Hello Fabric world!");
 	}
 
