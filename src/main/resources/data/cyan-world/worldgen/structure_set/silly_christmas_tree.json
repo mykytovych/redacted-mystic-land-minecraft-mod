@@ -1,0 +1,9 @@
+{
+  "structures": [ { "structure": "cyan-world:silly_christmas_tree", "weight": 1 } ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 10,
+    "separation": 4,
+    "salt": 676767
+  }
+}
