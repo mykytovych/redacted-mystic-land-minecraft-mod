@@ -1,0 +1,2 @@
+{ "parent": "minecraft:item/handheld",
+  "textures": { "layer0": "cyan-world:item/yahu_axe" } }
