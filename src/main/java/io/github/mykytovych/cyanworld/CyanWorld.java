@@ -1,6 +1,8 @@
 package io.github.mykytovych.cyanworld;
 import io.github.mykytovych.cyanworld.block.ModBlocks;
+import io.github.mykytovych.cyanworld.entity.ModEntities;
 import io.github.mykytovych.cyanworld.item.ModItems;
+import io.github.mykytovych.cyanworld.item.YahuTotem;
 import io.github.mykytovych.cyanworld.portal.ModPortals;
 import io.github.mykytovych.cyanworld.sound.ModSounds;
 import net.fabricmc.api.ModInitializer;
@@ -26,6 +28,8 @@ public class CyanWorld implements ModInitializer {
 		ModItems.initialize();
 		ModPortals.initialize();
 		ModSounds.initialize();
+		ModEntities.initialize();
+		YahuTotem.initialize();
 		LOGGER.info("Hello Fabric world!");
 	}
 
