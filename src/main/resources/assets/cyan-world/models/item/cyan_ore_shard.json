@@ -1,0 +1,2 @@
+{ "parent": "minecraft:item/generated",
+  "textures": { "layer0": "cyan-world:item/cyan_ore_shard" } }
