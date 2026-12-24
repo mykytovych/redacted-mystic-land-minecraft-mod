@@ -2,4 +2,7 @@
     "block.cyan-world.cyan_portal_frame": "Cyan Portal Frame",
     "block.cyan-world.cyan_stone": "Cyan Stone",
     "block.cyan-world.cyan_ore": "Cyan Ore",
-    "itemGroup.cyan-world": "Cyan World" }
+    "itemGroup.cyan-world": "Cyan World",
+    "item.cyan-world.cyan_ore_shard": "Cyan Shard"
+
+}

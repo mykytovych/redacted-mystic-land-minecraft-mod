@@ -1,4 +1,6 @@
 { "block.cyan-world.cyan_portal_frame": "Сіон Рамка Порталу",   
   "block.cyan-world.cyan_stone": "Сіоновий Камінь",
   "block.cyan-world.cyan_ore": "Сіонова Руда",
-  "itemGroup.cyan-world": "Cyan World" }
+  "itemGroup.cyan-world": "Cyan World",
+  "item.cyan-world.cyan_ore_shard": "Сіоновий Уламок"
+ }

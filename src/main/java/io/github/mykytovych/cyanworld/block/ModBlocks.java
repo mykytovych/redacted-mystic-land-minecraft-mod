@@ -10,14 +10,17 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.block.SoundType;	
-
+import net.minecraft.util.valueproviders.UniformInt;
+import net.minecraft.world.level.block.DropExperienceBlock;	
 
 public class ModBlocks {
 	public static final Block CYAN_PORTAL_FRAME = register(
-			new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(1.5f, 6.0f).requiresCorrectToolForDrops()),
+			new Block(BlockBehaviour.Properties.of().sound(SoundType.NETHER_GOLD_ORE).strength(5f, 12.0f).requiresCorrectToolForDrops()),
 			"cyan_portal_frame",
 			true
 	);
@@ -29,7 +32,8 @@ public class ModBlocks {
 	);
 
 	public static final Block CYAN_ORE = register(
-			new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(3.0f, 6.0f).requiresCorrectToolForDrops()),
+			new DropExperienceBlock(UniformInt.of(3, 8),
+					BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(3.0f, 6.0f).requiresCorrectToolForDrops()),
 			"cyan_ore",
 			true
 	);
