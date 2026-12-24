@@ -22,9 +22,18 @@ public class ModBlocks {
 			true
 	);
 	
+	public static final Block CYAN_STONE = register(
+			new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(1.5f, 6.0f).requiresCorrectToolForDrops()),
+			"cyan_stone",
+			true
+	);
+
 	public static void initialize() {
 		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.BUILDING_BLOCKS)
-				.register(entries -> entries.accept(CYAN_PORTAL_FRAME));
+				.register(entries -> {
+					entries.accept(CYAN_PORTAL_FRAME);
+					entries.accept(CYAN_STONE);
+				});
 	}
 
 	public static Block register(Block block, String name, boolean shouldRegisterItem) {

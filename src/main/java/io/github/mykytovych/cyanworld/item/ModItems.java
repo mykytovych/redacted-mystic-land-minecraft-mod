@@ -23,6 +23,9 @@ public class ModItems {
     public static void initialize() {
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB_KEY, TAB);
         ItemGroupEvents.modifyEntriesEvent(TAB_KEY)
-                .register(entries -> entries.accept(ModBlocks.CYAN_PORTAL_FRAME));
-    }
+                .register(entries -> { 
+                        entries.accept(ModBlocks.CYAN_PORTAL_FRAME);
+                        entries.accept(ModBlocks.CYAN_STONE);
+                });
+        }
 }

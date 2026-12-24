@@ -1,2 +1,5 @@
-{ "block.cyan-world.cyan_portal_frame": "Cyan Portal Frame",
-  "itemGroup.cyan-world": "Cyan World" }
+{ 
+    "block.cyan-world.cyan_portal_frame": "Cyan Portal Frame",
+    "block.cyan-world.cyan_stone": "Cyan Stone",
+    "block.cyan-world.cyan_ore": "Cyan Ore",
+    "itemGroup.cyan-world": "Cyan World" }
