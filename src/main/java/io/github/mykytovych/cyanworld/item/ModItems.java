@@ -11,6 +11,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.PickaxeItem;
+import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.item.HoeItem;
@@ -55,6 +56,9 @@ public class ModItems {
         new SwordItem(YahuTier.INSTANCE, new Item.Properties()
                 .attributes(SwordItem.createAttributes(YahuTier.INSTANCE, 3, -2.4F))));
                 
+        public static final Item TOTEM_OF_YAHU = Registry.register(
+        BuiltInRegistries.ITEM, CyanWorld.id("totem_of_yahu"),
+        new Item(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
 
         public static void initialize() {
                 Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB_KEY, TAB);
@@ -69,6 +73,7 @@ public class ModItems {
                         entries.accept(YAHU_SHOVEL);
                         entries.accept(YAHU_HOE);
                         entries.accept(YAHU_SWORD);
+                        entries.accept(TOTEM_OF_YAHU);
                 });
         }
 }
