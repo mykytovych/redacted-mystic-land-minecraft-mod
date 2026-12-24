@@ -1,0 +1,6 @@
+{ "type": "minecraft:crafting_shaped",
+  "pattern": [ "##", "#|", " |" ],
+  "key": {
+    "#": { "item": "cyan-world:cyan_ore_shard" },
+    "|": { "item": "minecraft:stick" } },
+  "result": { "id": "cyan-world:yahu_axe", "count": 1 } }

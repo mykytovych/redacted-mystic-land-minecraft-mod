@@ -3,6 +3,11 @@
     "block.cyan-world.cyan_stone": "Cyan Stone",
     "block.cyan-world.cyan_ore": "Cyan Ore",
     "itemGroup.cyan-world": "Cyan World",
-    "item.cyan-world.cyan_ore_shard": "Cyan Shard"
+    "item.cyan-world.cyan_ore_shard": "Cyan Shard",
+    "item.cyan-world.yahu_pickaxe": "Yahu Pickaxe",
+    "item.cyan-world.yahu_axe": "Yahu Axe",
+    "item.cyan-world.yahu_shovel": "Yahu Shovel",
+    "item.cyan-world.yahu_hoe": "Yahu Hoe",
+    "item.cyan-world.yahu_sword": "Yahu Sword"
 
 }

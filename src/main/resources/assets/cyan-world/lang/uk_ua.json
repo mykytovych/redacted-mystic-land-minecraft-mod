@@ -2,5 +2,10 @@
   "block.cyan-world.cyan_stone": "Сіоновий Камінь",
   "block.cyan-world.cyan_ore": "Сіонова Руда",
   "itemGroup.cyan-world": "Cyan World",
-  "item.cyan-world.cyan_ore_shard": "Сіоновий Уламок"
+  "item.cyan-world.cyan_ore_shard": "Сіоновий Уламок",
+  "item.cyan-world.yahu_pickaxe":  "Кайло Яху",
+  "item.cyan-world.yahu_axe": "Сокира Яху",
+  "item.cyan-world.yahu_shovel": "Лопата Яху",
+  "item.cyan-world.yahu_hoe": "Мотика Яху",
+  "item.cyan-world.yahu_sword": "Меч Яху"
  }
