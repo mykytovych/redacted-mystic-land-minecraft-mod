@@ -16,4 +16,8 @@
       { "name": "cyan-world:music/track13", "stream": true }
     ]
   }
+
+  "entity.big_yahu.ambient": { "sounds": [ "cyan-world:entity/big_yahu/ambient" ] },
+  "entity.big_yahu.hurt":    { "sounds": [ "cyan-world:entity/big_yahu/hurt" ] },
+  "entity.big_yahu.death":   { "sounds": [ "cyan-world:entity/big_yahu/death" ] }
 }
