@@ -26,6 +26,7 @@ public class ModItems {
                 .register(entries -> { 
                         entries.accept(ModBlocks.CYAN_PORTAL_FRAME);
                         entries.accept(ModBlocks.CYAN_STONE);
+                        entries.accept(ModBlocks.CYAN_ORE);
                 });
         }
 }

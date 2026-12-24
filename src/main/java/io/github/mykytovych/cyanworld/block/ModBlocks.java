@@ -28,11 +28,18 @@ public class ModBlocks {
 			true
 	);
 
+	public static final Block CYAN_ORE = register(
+			new Block(BlockBehaviour.Properties.of().sound(SoundType.STONE).strength(3.0f, 6.0f).requiresCorrectToolForDrops()),
+			"cyan_ore",
+			true
+	);
+
 	public static void initialize() {
 		ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.BUILDING_BLOCKS)
 				.register(entries -> {
 					entries.accept(CYAN_PORTAL_FRAME);
 					entries.accept(CYAN_STONE);
+					entries.accept(CYAN_ORE);
 				});
 	}
 
